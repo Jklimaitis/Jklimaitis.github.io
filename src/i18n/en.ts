@@ -133,41 +133,6 @@ export const en: Dicionario = {
     tecnologiasRotulo: 'Technologies',
     itens: [
       {
-        nome: 'Projeto Carros',
-        tags: ['monolith', 'web'],
-        descricao:
-          'Web application for registering and managing vehicles, built with Python and Django on the Model-View-Template architecture. Access control and authentication protect the administrative and operational routes. Dynamic filters search vehicles by several criteria, and file upload stores the photos. Persistence and business rules rely on the Django ORM and strictly validated forms.',
-        arquitetura: [
-          'Templates (HTML5/CSS)',
-          'Django Views (MVT)',
-          'ModelForms (validation)',
-          'Django ORM',
-          'Database (PostgreSQL)',
-        ],
-        destaques: [
-          'Python and Django backend with the MVT pattern, separating presentation from models and rules.',
-          'Native authentication flow that restricts access and protects the editing forms.',
-          'Static file upload and management tied to the model lifecycle.',
-          'Search and filtering backed by optimised Django ORM queries.',
-        ],
-        tecnologias: [
-          'Python',
-          'Django',
-          'Django ORM',
-          'ModelForms',
-          'HTML5',
-          'CSS3',
-          'PostgreSQL',
-        ],
-        meta: 'Python · updated Sep 2026',
-        links: [
-          {
-            rotulo: 'Repository source',
-            href: 'https://github.com/Jklimaitis/Projeto_Carros',
-          },
-        ],
-      },
-      {
         nome: 'home_shopper',
         tags: ['rest api', 'nfc-e', 'etl'],
         descricao:
@@ -203,6 +168,41 @@ export const en: Dicionario = {
           },
         ],
         nota: 'MIT licence',
+      },
+      {
+        nome: 'Projeto Carros',
+        tags: ['monolith', 'web'],
+        descricao:
+          'Web application for registering and managing vehicles, built with Python and Django on the Model-View-Template architecture. Access control and authentication protect the administrative and operational routes. Dynamic filters search vehicles by several criteria, and file upload stores the photos. Persistence and business rules rely on the Django ORM and strictly validated forms.',
+        arquitetura: [
+          'Templates (HTML5/CSS)',
+          'Django Views (MVT)',
+          'ModelForms (validation)',
+          'Django ORM',
+          'Database (PostgreSQL)',
+        ],
+        destaques: [
+          'Python and Django backend with the MVT pattern, separating presentation from models and rules.',
+          'Native authentication flow that restricts access and protects the editing forms.',
+          'Static file upload and management tied to the model lifecycle.',
+          'Search and filtering backed by optimised Django ORM queries.',
+        ],
+        tecnologias: [
+          'Python',
+          'Django',
+          'Django ORM',
+          'ModelForms',
+          'HTML5',
+          'CSS3',
+          'PostgreSQL',
+        ],
+        meta: 'Python · updated Sep 2026',
+        links: [
+          {
+            rotulo: 'Repository source',
+            href: 'https://github.com/Jklimaitis/Projeto_Carros',
+          },
+        ],
       },
       {
         nome: 'JK Workshop',

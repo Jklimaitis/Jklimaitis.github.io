@@ -133,41 +133,6 @@ export const pt: Dicionario = {
     tecnologiasRotulo: 'Tecnologias',
     itens: [
       {
-        nome: 'Projeto Carros',
-        tags: ['monólito', 'web'],
-        descricao:
-          'Aplicação web para cadastro e gestão de veículos, desenvolvida com Python e Django sobre a arquitetura Model-View-Template. Tem controle de acesso e autenticação para proteger as rotas administrativas e operacionais. Oferece filtros dinâmicos para pesquisar veículos por múltiplos critérios e upload de arquivos para guardar as fotografias. A persistência e as regras de negócio ficam com o Django ORM e com formulários de validação estrita.',
-        arquitetura: [
-          'Templates (HTML5/CSS)',
-          'Django Views (MVT)',
-          'ModelForms (validação)',
-          'Django ORM',
-          'Base de dados (PostgreSQL)',
-        ],
-        destaques: [
-          'Backend em Python e Django com padrão MVT, separando apresentação de modelos e regras.',
-          'Fluxo de autenticação nativo para restringir acessos e proteger os formulários de edição.',
-          'Upload e gestão de arquivos estáticos integrados ao ciclo de vida dos modelos.',
-          'Busca e filtragem com queries otimizadas pelo Django ORM.',
-        ],
-        tecnologias: [
-          'Python',
-          'Django',
-          'Django ORM',
-          'ModelForms',
-          'HTML5',
-          'CSS3',
-          'PostgreSQL',
-        ],
-        meta: 'Python · atualizado set 2026',
-        links: [
-          {
-            rotulo: 'Código do repositório',
-            href: 'https://github.com/Jklimaitis/Projeto_Carros',
-          },
-        ],
-      },
-      {
         nome: 'home_shopper',
         tags: ['api rest', 'nfc-e', 'etl'],
         descricao:
@@ -203,6 +168,41 @@ export const pt: Dicionario = {
           },
         ],
         nota: 'licença MIT',
+      },
+      {
+        nome: 'Projeto Carros',
+        tags: ['monólito', 'web'],
+        descricao:
+          'Aplicação web para cadastro e gestão de veículos, desenvolvida com Python e Django sobre a arquitetura Model-View-Template. Tem controle de acesso e autenticação para proteger as rotas administrativas e operacionais. Oferece filtros dinâmicos para pesquisar veículos por múltiplos critérios e upload de arquivos para guardar as fotografias. A persistência e as regras de negócio ficam com o Django ORM e com formulários de validação estrita.',
+        arquitetura: [
+          'Templates (HTML5/CSS)',
+          'Django Views (MVT)',
+          'ModelForms (validação)',
+          'Django ORM',
+          'Base de dados (PostgreSQL)',
+        ],
+        destaques: [
+          'Backend em Python e Django com padrão MVT, separando apresentação de modelos e regras.',
+          'Fluxo de autenticação nativo para restringir acessos e proteger os formulários de edição.',
+          'Upload e gestão de arquivos estáticos integrados ao ciclo de vida dos modelos.',
+          'Busca e filtragem com queries otimizadas pelo Django ORM.',
+        ],
+        tecnologias: [
+          'Python',
+          'Django',
+          'Django ORM',
+          'ModelForms',
+          'HTML5',
+          'CSS3',
+          'PostgreSQL',
+        ],
+        meta: 'Python · atualizado set 2026',
+        links: [
+          {
+            rotulo: 'Código do repositório',
+            href: 'https://github.com/Jklimaitis/Projeto_Carros',
+          },
+        ],
       },
       {
         nome: 'JK Workshop',
