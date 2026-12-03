@@ -169,7 +169,7 @@ export const pt: Dicionario = {
       },
       {
         nome: 'home_shopper',
-        tags: ['api rest', 'dados'],
+        tags: ['api rest', 'nfc-e', 'etl'],
         descricao:
           'Sistema de monitoramento de preços de supermercado: o PDF da nota fiscal (NFC-e) entra, os itens são extraídos e conferidos contra a chave de acesso e os totais impressos, e o preço é recalculado na unidade-base para comparar entre lojas. Cada linha passa por revisão humana e a consolidação é transacional. Reúne a API em FastAPI, o BFF em Django que guarda a sessão e o schema PostgreSQL com RLS por titular.',
         arquitetura: [

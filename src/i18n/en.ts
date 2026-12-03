@@ -169,7 +169,7 @@ export const en: Dicionario = {
       },
       {
         nome: 'home_shopper',
-        tags: ['rest api', 'data'],
+        tags: ['rest api', 'nfc-e', 'etl'],
         descricao:
           'Supermarket price monitor: the fiscal receipt PDF (NFC-e) goes in, the items are extracted and checked against the access key and the printed totals, and every price is recalculated in the product base unit so stores become comparable. Each line goes through human review and consolidation is transactional. The repository holds the FastAPI backend, the Django BFF that stores the session and the PostgreSQL schema with row level security per holder.',
         arquitetura: [
